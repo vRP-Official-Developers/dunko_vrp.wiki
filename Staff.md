@@ -1,18 +1,18 @@
-Current staff is:
+DunkoPlays @Dunko#9090 - Lead Developer
 
-`Dunko - Lead Developer`
+Levy- Developer
 
-`Levy- Developer`
+Buk Changlo @Farmer_OpenCAD#0001 - Senior Project Management & Trusted Developer
 
-`Buk Changlo @Farmer_OpenCAD#0001 - Senior Project Management & Trusted Developer`
+Bade @Bade#8473- Senior Management Team & Lead Support
 
-`Bade @Bade#8473- Senior Project Management Team & Lead Support`
-
-Leland @Leland#3465- Management Team
+Leland @Leland#3465- Management Team & Developer
 
 Nix @Nix#2645- Management Team & Support Team Member
 
 Velns @Velns#0666- Management Team Member & Lead Support
+
+DeontaeS. @DeontaeS.#1104 - Lead Support Team Member & Trusted Developer 
 
 TheDarkNoise @TheDarkNoise#6933-Management Team Member & Lead Support
 
@@ -32,8 +32,20 @@ SiL3NX | OriginalRP.com - Trusted Developer & Support Team Member
 
 Vanyangel @Vanyangel#4719- Trusted Developer
 
-DeontaeS. @DeontaeS.#1104 - Trusted Developer & Support Team Member
-
 Daimkake @Daimkake#4056 - Support Team Member
 
 Leo SHK @Leo SHK#7034 - Support Team Member
+
+Atesh @Atesh#6842 - Support Team Member(Trial)
+
+DAiTYAS @DAiTYAS#9088 - Support Team Member(Trial)
+
+Huawei @Huawei#7669 - Support Team Member(Trial)
+
+MICI2k @MICI2k#3937 - Support Team Member(Trial)
+
+twitch.tv/sherran_ @twitch.tv/sherran_#1604 - Support Team Member(Trial)
+
+UltraFC//Antonio T. @UltraFC//Antonio T.#9822 - Support Team Member(Trial)
+
+vaccie @vaccie#1897 - Support Team Member(Trial)
