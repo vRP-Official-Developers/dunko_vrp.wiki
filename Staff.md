@@ -4,7 +4,7 @@ Current staff is:
 
 `Levy- Developer`
 
-`Buk Changlo @Farmer_OpenCAD#0001 - Senior Project Management & Lead Support`
+`Buk Changlo @Farmer_OpenCAD#0001 - Senior Project Management & Trusted Developer`
 
 `Bade @Bade#8473- Senior Project Management Team & Lead Support`
 
